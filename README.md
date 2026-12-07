@@ -1,81 +1,48 @@
 <div align="center">
 
-# ⚡ Abdul Rafay Awan
+# Abdul Rafay Awan
 
-### BS Artificial Intelligence Student · C++ & React Developer
+**BS Artificial Intelligence student · Riphah International University, Islamabad**
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=18&amp;color=0077B6&amp;center=true&amp;width=600&amp;lines=Building+C%2B%2B+and+React+applications;Learning+machine+learning+with+Python" alt="Building C++ and React applications and learning machine learning with Python">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;duration=2200&amp;pause=900&amp;center=true&amp;vCenter=true&amp;width=440&amp;height=42&amp;repeat=false&amp;color=5EEAD4&amp;lines=C%2B%2B%20APIs%20and%20delivery%20routing;React%20dashboards%20and%20maps;Machine%20learning%20with%20Python">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;duration=2200&amp;pause=900&amp;center=true&amp;vCenter=true&amp;width=440&amp;height=42&amp;repeat=false&amp;color=0F766E&amp;lines=C%2B%2B%20APIs%20and%20delivery%20routing;React%20dashboards%20and%20maps;Machine%20learning%20with%20Python" alt="C++ APIs and delivery routing, React dashboards and maps, and machine learning with Python">
+</picture>
 
 <br>
 
-<a href="https://github.com/AbdulrafayAwan-72427"><img src="https://img.shields.io/github/followers/AbdulrafayAwan-72427?label=Followers&amp;style=for-the-badge&amp;logo=github" alt="GitHub followers"></a>
-<a href="https://github.com/AbdulrafayAwan-72427?tab=repositories"><img src="https://img.shields.io/github/stars/AbdulrafayAwan-72427?style=for-the-badge&amp;logo=github&amp;color=yellow" alt="GitHub stars"></a>
-<a href="https://abdulrafayawan-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0077B6?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"></a>
+<a href="https://abdulrafayawan-portfolio.vercel.app/"><img alt="Visit portfolio" src="https://img.shields.io/badge/Visit_Portfolio-0F766E?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"></a>
+<a href="https://github.com/AbdulrafayAwan-72427?tab=repositories"><img alt="Browse repositories" src="https://img.shields.io/badge/Browse_Repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
 
 </div>
 
----
+I build C++ backends and React interfaces for order management, delivery planning, and civic reporting. I also use Python to prepare datasets, train models, and evaluate predictions.
 
-## 🧠 About Me
-
-I'm a BS Artificial Intelligence student at Riphah International University in Islamabad, Pakistan. I build C++ applications, connect them to React interfaces through REST APIs, and practice machine learning with Python.
-
----
-
-## ⚡ What I Do
-
-| Area | What I build |
-| --- | --- |
-| C++ and data structures | Order management, complaint tracking, and delivery route planning |
-| Web development | Responsive dashboards, interactive maps, and project portfolios |
-| Backend and databases | REST APIs, SQLite persistence, and Supabase authentication |
-| Machine learning | Data preparation, model training, and prediction evaluation in Python |
-
----
-
-## 🛠️ Tech Stack
-
-<img src="https://skillicons.dev/icons?i=cpp,python,java,ts,react,vite,tailwind,sqlite,supabase,git,github,vercel&amp;perline=6" alt="C++, Python, Java, TypeScript, React, Vite, Tailwind CSS, SQLite, Supabase, Git, GitHub, and Vercel">
-
-I also use pandas, NumPy, scikit-learn, Matplotlib, Leaflet, and CMake.
-
----
-
-## 🚀 Featured Work
+## Featured projects
 
 ### [Online Store Orders Management System](https://github.com/AbdulrafayAwan-72427/Online-Store-Orders-Management-System)
 
-A C++ API and React dashboard for managing orders and delivery trips. Its delivery planner uses Dijkstra's algorithm to find shortest routes.
+A React dashboard and C++ API for managing orders and delivery trips. The delivery planner uses Dijkstra's algorithm to find the fastest route through a weighted city graph.
 
-**C++17 · React · TypeScript · Data Structures**
+**C++17 · React · TypeScript · Dijkstra's algorithm**
 
 ### [CivicFix Pakistan](https://github.com/AbdulrafayAwan-72427/CivicFix-Pakistan)
 
-A municipal complaint management project for tracking reports, assignments, and status history. It uses custom data structures in C++ and stores data in SQLite.
+A municipal complaint management system with tracking codes, staff assignments, and status history. The C++ backend stores complaints in SQLite and uses custom queues and stacks for complaint workflows and admin undo.
 
-**C++17 · SQLite · Data Structures**
+**C++17 · SQLite · Queues and stacks**
 
 ### ChargeNear Pakistan
 
-An EV charging discovery project for Islamabad and Rawalpindi. Explore demo charging stations on an interactive map and filter them by connector, power, or access type.
+An EV charging station finder for Islamabad and Rawalpindi. The demo combines a Leaflet map with filters for connector, charging power, and access type. Station details show when availability information was last updated.
 
 **React · TypeScript · Supabase · Leaflet**
 
-### [Personal Portfolio](https://abdulrafayawan-portfolio.vercel.app/)
+## Tools I use
 
-My project portfolio with screenshots, technical summaries, and a downloadable CV.
-
-**React · TypeScript · Tailwind CSS · Vercel**
-
----
-
-## 🌐 Connect With Me
-
-<div align="center">
-
-<a href="https://github.com/AbdulrafayAwan-72427"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&amp;logo=github" alt="GitHub profile"></a>
-<a href="https://abdulrafayawan-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-0077B6?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Portfolio"></a>
-
-<img src="https://komarev.com/ghpvc/?username=AbdulrafayAwan-72427&amp;label=PROFILE%20VIEWS&amp;color=0077B6&amp;style=for-the-badge" alt="Profile views">
-
-</div>
+| Area | Tools |
+| --- | --- |
+| Backend and databases | C++17, SQLite, REST APIs, CMake |
+| Frontend and maps | React, TypeScript, Tailwind CSS, Leaflet |
+| Machine learning and data | Python, pandas, NumPy, scikit-learn, Matplotlib |
+| Development and deployment | Git, GitHub, Supabase, Vercel |
