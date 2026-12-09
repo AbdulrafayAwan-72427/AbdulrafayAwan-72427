@@ -89,8 +89,8 @@ EV charging station finder for Islamabad and Rawalpindi — Leaflet map with con
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=AbdulrafayAwan-72427&show_icons=true&hide_border=true&title_color=0F766E&icon_color=14B8A6&text_color=334155&bg_color=00000000" alt="GitHub stats"/>
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulrafayAwan-72427&layout=compact&hide_border=true&title_color=0F766E&text_color=334155&bg_color=00000000" alt="Top languages"/>
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AbdulrafayAwan-72427&theme=default" alt="GitHub stats"/>
+<img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=AbdulrafayAwan-72427&theme=default" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=AbdulrafayAwan-72427&hide_border=true&ring=0F766E&fire=14B8A6&currStreakLabel=0F766E" alt="GitHub streak"/>
 
