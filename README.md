@@ -1,72 +1,107 @@
 <div align="center">
 
-# Abdul Rafay Awan
-
-**BS Artificial Intelligence student · Riphah International University, Islamabad**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F766E,100:14B8A6&height=190&section=header&text=Abdul%20Rafay%20Awan&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=BS%20Artificial%20Intelligence%20%C2%B7%20Riphah%20International%20University%2C%20Islamabad&descAlignY=58&descSize=16" alt="Abdul Rafay Awan"/>
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;duration=2200&amp;pause=900&amp;center=true&amp;vCenter=true&amp;width=440&amp;height=42&amp;repeat=false&amp;color=5EEAD4&amp;lines=C%2B%2B%20APIs%20and%20delivery%20routing;React%20dashboards%20and%20maps;Machine%20learning%20with%20Python">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;size=19&amp;duration=2200&amp;pause=900&amp;center=true&amp;vCenter=true&amp;width=440&amp;height=42&amp;repeat=false&amp;color=0F766E&amp;lines=C%2B%2B%20APIs%20and%20delivery%20routing;React%20dashboards%20and%20maps;Machine%20learning%20with%20Python" alt="C++ APIs and delivery routing, React dashboards and maps, and machine learning with Python">
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2400&pause=800&center=true&vCenter=true&width=560&height=42&color=5EEAD4&lines=C%2B%2B+APIs+and+delivery+routing;React+dashboards+and+maps;Machine+learning+with+Python;Turning+semester+projects+into+real+products">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=19&duration=2400&pause=800&center=true&vCenter=true&width=560&height=42&color=0F766E&lines=C%2B%2B+APIs+and+delivery+routing;React+dashboards+and+maps;Machine+learning+with+Python;Turning+semester+projects+into+real+products" alt="C++ APIs and delivery routing, React dashboards and maps, machine learning with Python">
 </picture>
 
 <br>
 
-<a href="https://abdulrafayawan-portfolio.vercel.app/"><img alt="Visit portfolio" src="https://img.shields.io/badge/Visit_Portfolio-0F766E?style=for-the-badge&amp;logo=vercel&amp;logoColor=white"></a>
-<a href="https://github.com/AbdulrafayAwan-72427?tab=repositories"><img alt="Browse repositories" src="https://img.shields.io/badge/Browse_Repositories-24292F?style=for-the-badge&amp;logo=github&amp;logoColor=white"></a>
+<a href="https://abdulrafayawan-portfolio.vercel.app/"><img alt="Visit portfolio" src="https://img.shields.io/badge/Visit_Portfolio-0F766E?style=for-the-badge&logo=vercel&logoColor=white"></a>
+<a href="https://household-energy-forecast.streamlit.app/"><img alt="Live app" src="https://img.shields.io/badge/Live_App-Household_Energy-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white"></a>
+<a href="https://github.com/AbdulrafayAwan-72427?tab=repositories"><img alt="Browse repositories" src="https://img.shields.io/badge/Browse_Repositories-24292F?style=for-the-badge&logo=github&logoColor=white"></a>
+<img alt="Profile views" src="https://komarev.com/ghpvc/?username=AbdulrafayAwan-72427&style=for-the-badge&color=0F766E&label=Profile+views">
 
 </div>
 
-I build C++ backends and React interfaces for order management, delivery planning, and civic reporting. I also use Python to prepare datasets, train models, and evaluate predictions.
+---
 
-## Featured projects
+## 👋 About me
 
-### [Online Store Orders Management System](https://github.com/AbdulrafayAwan-72427/Online-Store-Orders-Management-System)
+🎓 BS Artificial Intelligence student (Semester 3) at **Riphah International University, Islamabad**
 
-A React dashboard and C++ API for managing orders and delivery trips. The delivery planner uses Dijkstra's algorithm to find the fastest route through a weighted city graph.
+🛠️ I build **C++ backends** and **React interfaces** for order management, delivery planning, and civic reporting
 
-**C++17 · React · TypeScript · Dijkstra's algorithm**
+🤖 I use **Python** to prepare datasets, train models, and evaluate predictions honestly — chronological splits, held-out tests, no inflated claims
 
-### [CivicFix Pakistan](https://github.com/AbdulrafayAwan-72427/CivicFix-Pakistan)
+🚀 Currently growing **[CivicFix Pakistan](https://github.com/AbdulrafayAwan-72427/CivicFix-Pakistan)** from a personal project toward freelance client work
 
-A municipal complaint management system with tracking codes, staff assignments, and status history. The C++ backend stores complaints in SQLite and uses custom queues and stacks for complaint workflows and admin undo.
+🌱 Learning by shipping: every semester project ends as a working app, a tested repo, and a clear README
 
-**C++17 · SQLite · Queues and stacks**
+---
 
-### ChargeNear Pakistan
+## 🌟 Featured projects
 
-An EV charging station finder for Islamabad and Rawalpindi. The demo combines a Leaflet map with filters for connector, charging power, and access type. Station details show when availability information was last updated.
-
-**React · TypeScript · Supabase · Leaflet**
-
-### [Household Energy](https://github.com/AbdulrafayAwan-72427/household-energy-forecast) · [Live app](https://household-energy-forecast.streamlit.app/)
-
-A Streamlit dashboard that estimates next-day household electricity use in kWh and the estimated charge in rupees. Linear Regression MAE 4.01 kWh vs 4.30 kWh baseline on 137 held-out dates, plus K-Means usage groups.
-
+### ⚡ [Household Energy](https://github.com/AbdulrafayAwan-72427/household-energy-forecast) · [▶ Live app](https://household-energy-forecast.streamlit.app/)
+Streamlit dashboard estimating next-day household electricity use in **kWh** and the estimated charge in **rupees**, shown separately. Linear Regression **MAE 4.01 kWh** vs 4.30 kWh baseline on 137 held-out dates, plus K-Means usage groups and a Model Lab.
 **Python · Streamlit · scikit-learn · pandas**
 
-### [Weather-Aware Bike Rental Demand Prediction](https://github.com/AbdulrafayAwan-72427/weather-aware-bike-rental)
+### 🏙️ [CivicFix Pakistan](https://github.com/AbdulrafayAwan-72427/CivicFix-Pakistan)
+Municipal complaint management for Pakistani cities — citizens report with a photo and map pin, track with a code; staff resolve in order; admins manage from one dashboard. C++17 API, SQLite, React frontend, FastAPI ML routing.
+**C++17 · React · SQLite · FastAPI**
 
-Hourly Seoul bike-rental demand from weather and calendar information. Random Forest validation MAE 162.2, test MAE 243.3, with an honest autumn-only test limitation.
+### 📦 [Online Store Orders Management System](https://github.com/AbdulrafayAwan-72427/Online-Store-Orders-Management-System)
+React dashboard and C++ API for orders and delivery trips, with six custom data structures and Dijkstra delivery-route planning through a weighted city graph.
+**C++17 · React · TypeScript · Dijkstra's algorithm**
 
+### 🔎 [FindIt Pakistan](https://github.com/AbdulrafayAwan-72427/FindIt-Pakistan)
+Smart lost & found matching for Pakistani cities — every major data structure does real work in the running application.
+**C++17 · Qt 6 · SQLite · CMake**
+
+### 🚲 [Weather-Aware Bike Rental Demand Prediction](https://github.com/AbdulrafayAwan-72427/weather-aware-bike-rental)
+Hourly Seoul bike-rental demand from weather and calendar data. Random Forest validation MAE 162.2, test MAE 243.3 — with the honest limitation that the test period is autumn-only.
 **Python · scikit-learn · Flask**
 
-### [Industrial Equipment Failure Predictor](https://github.com/AbdulrafayAwan-72427/predictive-maintenance-app) · [Live app](https://predictive-maintenance-app-e5l5xlrzb2kxr48lggepue.streamlit.app/)
-
+### 🏭 [Industrial Equipment Failure Predictor](https://github.com/AbdulrafayAwan-72427/predictive-maintenance-app) · [▶ Live app](https://predictive-maintenance-app-e5l5xlrzb2kxr48lggepue.streamlit.app/)
 End-to-end ML web app predicting equipment failure from sensor telemetry, handling class imbalance with SMOTE and Precision-Recall threshold tuning.
-
 **Python · Streamlit · scikit-learn · SMOTE**
 
-### [Handwritten Digit Classifier](https://github.com/AbdulrafayAwan-72427/digit-classifier)
-
-Linear SVM on 8×8 handwritten digits — 97.5% accuracy on 360 held-out images, with an interactive Streamlit demo.
-
+### ✍️ [Handwritten Digit Classifier](https://github.com/AbdulrafayAwan-72427/digit-classifier)
+Linear SVM on 8×8 handwritten digits — **97.5% accuracy** on 360 held-out images, with an interactive Streamlit demo.
 **Python · scikit-learn · Streamlit**
 
-## Tools I use
+### 🔌 ChargeNear Pakistan
+EV charging station finder for Islamabad and Rawalpindi — Leaflet map with connector, charging-power and access filters, and last-updated availability details.
+**React · TypeScript · Supabase · Leaflet**
+
+---
+
+## 🧰 Tech stack
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=cpp,py,react,ts,sqlite,fastapi,flask,tailwind,vite,supabase,git,github,vercel,vscode&perline=7" alt="C++, Python, React, TypeScript, SQLite, FastAPI, Flask, Tailwind, Vite, Supabase, Git, GitHub, Vercel, VS Code"/>
+
+</div>
 
 | Area | Tools |
 | --- | --- |
-| Backend and databases | C++17, SQLite, REST APIs, CMake |
-| Frontend and maps | React, TypeScript, Tailwind CSS, Leaflet |
-| Machine learning and data | Python, pandas, NumPy, scikit-learn, Matplotlib |
-| Development and deployment | Git, GitHub, Supabase, Vercel |
+| Backend and databases | C++17, SQLite, REST APIs, CMake, FastAPI, Flask |
+| Frontend and maps | React, TypeScript, Tailwind CSS, Leaflet, Vite |
+| Machine learning and data | Python, pandas, NumPy, scikit-learn, Matplotlib, Streamlit |
+| Development and deployment | Git, GitHub, Supabase, Vercel, Streamlit Community Cloud |
+
+---
+
+## 📊 GitHub stats
+
+<div align="center">
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=AbdulrafayAwan-72427&show_icons=true&hide_border=true&title_color=0F766E&icon_color=14B8A6&text_color=334155&bg_color=00000000" alt="GitHub stats"/>
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=AbdulrafayAwan-72427&layout=compact&hide_border=true&title_color=0F766E&text_color=334155&bg_color=00000000" alt="Top languages"/>
+
+<img src="https://streak-stats.demolab.com?user=AbdulrafayAwan-72427&hide_border=true&ring=0F766E&fire=14B8A6&currStreakLabel=0F766E" alt="GitHub streak"/>
+
+</div>
+
+---
+
+<div align="center">
+
+**Building in public, one verified project at a time.** ⚡
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:14B8A6,100:0F766E&height=110&section=footer" alt=""/>
+
+</div>
