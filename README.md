@@ -38,6 +38,30 @@ An EV charging station finder for Islamabad and Rawalpindi. The demo combines a 
 
 **React · TypeScript · Supabase · Leaflet**
 
+### [Household Energy](https://github.com/AbdulrafayAwan-72427/household-energy-forecast) · [Live app](https://household-energy-forecast.streamlit.app/)
+
+A Streamlit dashboard that estimates next-day household electricity use in kWh and the estimated charge in rupees. Linear Regression MAE 4.01 kWh vs 4.30 kWh baseline on 137 held-out dates, plus K-Means usage groups.
+
+**Python · Streamlit · scikit-learn · pandas**
+
+### [Weather-Aware Bike Rental Demand Prediction](https://github.com/AbdulrafayAwan-72427/weather-aware-bike-rental)
+
+Hourly Seoul bike-rental demand from weather and calendar information. Random Forest validation MAE 162.2, test MAE 243.3, with an honest autumn-only test limitation.
+
+**Python · scikit-learn · Flask**
+
+### [Industrial Equipment Failure Predictor](https://github.com/AbdulrafayAwan-72427/predictive-maintenance-app) · [Live app](https://predictive-maintenance-app-e5l5xlrzb2kxr48lggepue.streamlit.app/)
+
+End-to-end ML web app predicting equipment failure from sensor telemetry, handling class imbalance with SMOTE and Precision-Recall threshold tuning.
+
+**Python · Streamlit · scikit-learn · SMOTE**
+
+### [Handwritten Digit Classifier](https://github.com/AbdulrafayAwan-72427/digit-classifier)
+
+Linear SVM on 8×8 handwritten digits — 97.5% accuracy on 360 held-out images, with an interactive Streamlit demo.
+
+**Python · scikit-learn · Streamlit**
+
 ## Tools I use
 
 | Area | Tools |
