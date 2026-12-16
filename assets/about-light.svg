@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="262" viewBox="0 0 830 262" role="img">
+<style>
+  text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328}
+  .mono{font-family:'SF Mono',Consolas,'Liberation Mono',monospace}
+  .muted{fill:#59636e} .accent{fill:#216e39} .link{fill:#0969da}
+  .sq{opacity:0;transform-box:fill-box;transform-origin:center;animation:sq 10s ease-in-out infinite}
+  @keyframes sq{0%{opacity:0;transform:scale(.3)}5%{opacity:1;transform:scale(1)}80%{opacity:1;transform:scale(1)}90%{opacity:0;transform:scale(.3)}100%{opacity:0}}
+  .fade{opacity:0;animation:fade 10s ease infinite}
+  @keyframes fade{0%{opacity:0;transform:translateY(6px)}6%{opacity:1;transform:translateY(0)}80%{opacity:1;transform:translateY(0)}90%{opacity:0}100%{opacity:0}}
+  .flick{animation:flick 10s linear infinite}
+  @keyframes flick{0%{opacity:.12}12%{opacity:.5}24%{opacity:.08}36%{opacity:.45}48%{opacity:.15}60%{opacity:.4}72%{opacity:.2}82%{opacity:.25}90%{opacity:0}100%{opacity:0}}
+  .drop{opacity:0;transform-box:fill-box;transform-origin:center;animation:drop 10s ease infinite}
+  @keyframes drop{0%{opacity:0;transform:translateY(-26px)}6%{opacity:1;transform:translateY(0)}80%{opacity:1;transform:translateY(0)}90%{opacity:0}100%{opacity:0}}
+  .flip{opacity:0;transform-box:fill-box;transform-origin:center;animation:flip 10s ease infinite}
+  @keyframes flip{0%{opacity:0;transform:rotateX(90deg)}7%{opacity:1;transform:rotateX(0deg)}80%{opacity:1;transform:rotateX(0deg)}90%{opacity:0}100%{opacity:0}}
+  .pulse{animation:pulse 10s ease-in-out infinite}
+  @keyframes pulse{0%,55%{opacity:1}65%{opacity:.35}75%{opacity:1}85%{opacity:.35}92%,100%{opacity:0}}.branch{animation:branch 10s ease infinite}
+  @keyframes branch{0%{stroke-dashoffset:152}22%{stroke-dashoffset:0}80%{stroke-dashoffset:0}90%,100%{stroke-dashoffset:152}}</style>
+<rect x="0.5" y="0.5" width="829" height="261" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<text class="mono muted fade" style="animation-delay:-9.90s" x="28" y="36" font-size="14">$ git log --oneline --graph</text><line x1="44" y1="62" x2="44" y2="214" stroke="#216e39" stroke-width="2"
+    stroke-dasharray="152" stroke-dashoffset="152" class="branch"/><rect class="sq" style="animation-delay:-9.50s" x="39.0" y="57.0" width="10" height="10" rx="2" fill="#216e39"/><text class="mono fade" style="animation-delay:-9.35s" x="66" y="67" font-size="13.5"><tspan class="accent">48e8fc3</tspan><tspan>  BS Artificial Intelligence student @ Riphah International University, Islamabad</tspan></text><rect class="sq" style="animation-delay:-9.05s" x="39.0" y="95.0" width="10" height="10" rx="2" fill="#216e39"/><text class="mono fade" style="animation-delay:-8.90s" x="66" y="105" font-size="13.5"><tspan class="accent">d9f011c</tspan><tspan>  Building CivicFix Pakistan — AI municipal complaint platform</tspan></text><rect class="sq" style="animation-delay:-8.60s" x="39.0" y="133.0" width="10" height="10" rx="2" fill="#216e39"/><text class="mono fade" style="animation-delay:-8.45s" x="66" y="143" font-size="13.5"><tspan class="accent">1d5c4f5</tspan><tspan>  Building ChargeNear — EV charger booking for Islamabad–Rawalpindi</tspan></text><rect class="sq" style="animation-delay:-8.15s" x="39.0" y="171.0" width="10" height="10" rx="2" fill="#216e39"/><text class="mono fade" style="animation-delay:-8.00s" x="66" y="181" font-size="13.5"><tspan class="accent">db9f8ff</tspan><tspan>  ML projects with live demos: energy forecasting, bike demand, digit classifier</tspan></text><rect class="sq" style="animation-delay:-7.70s" x="39.0" y="209.0" width="10" height="10" rx="2" fill="#216e39"/><text class="mono fade" style="animation-delay:-7.55s" x="66" y="219" font-size="13.5"><tspan class="accent">5ff28be</tspan><tspan>  Open to freelance work — portfolio below</tspan></text>
+</svg>

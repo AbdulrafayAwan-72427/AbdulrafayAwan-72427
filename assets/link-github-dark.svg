@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="210" height="48" viewBox="0 0 210 48" role="img">
+<style>
+  text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6edf3}
+  .mono{font-family:'SF Mono',Consolas,'Liberation Mono',monospace}
+  .muted{fill:#9198a1} .accent{fill:#39d353} .link{fill:#4493f8}
+  .sq{opacity:0;transform-box:fill-box;transform-origin:center;animation:sq 10s ease-in-out infinite}
+  @keyframes sq{0%{opacity:0;transform:scale(.3)}5%{opacity:1;transform:scale(1)}80%{opacity:1;transform:scale(1)}90%{opacity:0;transform:scale(.3)}100%{opacity:0}}
+  .fade{opacity:0;animation:fade 10s ease infinite}
+  @keyframes fade{0%{opacity:0;transform:translateY(6px)}6%{opacity:1;transform:translateY(0)}80%{opacity:1;transform:translateY(0)}90%{opacity:0}100%{opacity:0}}
+  .flick{animation:flick 10s linear infinite}
+  @keyframes flick{0%{opacity:.12}12%{opacity:.5}24%{opacity:.08}36%{opacity:.45}48%{opacity:.15}60%{opacity:.4}72%{opacity:.2}82%{opacity:.25}90%{opacity:0}100%{opacity:0}}
+  .drop{opacity:0;transform-box:fill-box;transform-origin:center;animation:drop 10s ease infinite}
+  @keyframes drop{0%{opacity:0;transform:translateY(-26px)}6%{opacity:1;transform:translateY(0)}80%{opacity:1;transform:translateY(0)}90%{opacity:0}100%{opacity:0}}
+  .flip{opacity:0;transform-box:fill-box;transform-origin:center;animation:flip 10s ease infinite}
+  @keyframes flip{0%{opacity:0;transform:rotateX(90deg)}7%{opacity:1;transform:rotateX(0deg)}80%{opacity:1;transform:rotateX(0deg)}90%{opacity:0}100%{opacity:0}}
+  .pulse{animation:pulse 10s ease-in-out infinite}
+  @keyframes pulse{0%,55%{opacity:1}65%{opacity:.35}75%{opacity:1}85%{opacity:.35}92%,100%{opacity:0}}</style>
+<rect x="0.5" y="0.5" width="209" height="47" rx="10" fill="#0d1117" stroke="#30363d"/>
+<rect class="sq" style="animation-delay:-9.65s" x="16.0" y="12.0" width="10" height="10" rx="2.5" fill="#006d32"/><rect class="sq" style="animation-delay:-9.57s" x="29.0" y="12.0" width="10" height="10" rx="2.5" fill="#26a641"/><rect class="sq" style="animation-delay:-9.49s" x="16.0" y="25.0" width="10" height="10" rx="2.5" fill="#26a641"/><rect class="sq" style="animation-delay:-9.41s" x="29.0" y="25.0" width="10" height="10" rx="2.5" fill="#39d353"/><text class="fade" style="animation-delay:-9.35s" x="56" y="30" font-size="16" font-weight="600">GitHub</text>
+</svg>

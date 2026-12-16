@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="152" viewBox="0 0 410 152" role="img">
+<style>
+  text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#e6edf3}
+  .mono{font-family:'SF Mono',Consolas,'Liberation Mono',monospace}
+  .muted{fill:#9198a1} .accent{fill:#39d353} .link{fill:#4493f8}
+  .sq{opacity:0;transform-box:fill-box;transform-origin:center;animation:sq 10s ease-in-out infinite}
+  @keyframes sq{0%{opacity:0;transform:scale(.3)}5%{opacity:1;transform:scale(1)}80%{opacity:1;transform:scale(1)}90%{opacity:0;transform:scale(.3)}100%{opacity:0}}
+  .fade{opacity:0;animation:fade 10s ease infinite}
+  @keyframes fade{0%{opacity:0;transform:translateY(6px)}6%{opacity:1;transform:translateY(0)}80%{opacity:1;transform:translateY(0)}90%{opacity:0}100%{opacity:0}}
+  .flick{animation:flick 10s linear infinite}
+  @keyframes flick{0%{opacity:.12}12%{opacity:.5}24%{opacity:.08}36%{opacity:.45}48%{opacity:.15}60%{opacity:.4}72%{opacity:.2}82%{opacity:.25}90%{opacity:0}100%{opacity:0}}
+  .drop{opacity:0;transform-box:fill-box;transform-origin:center;animation:drop 10s ease infinite}
+  @keyframes drop{0%{opacity:0;transform:translateY(-26px)}6%{opacity:1;transform:translateY(0)}80%{opacity:1;transform:translateY(0)}90%{opacity:0}100%{opacity:0}}
+  .flip{opacity:0;transform-box:fill-box;transform-origin:center;animation:flip 10s ease infinite}
+  @keyframes flip{0%{opacity:0;transform:rotateX(90deg)}7%{opacity:1;transform:rotateX(0deg)}80%{opacity:1;transform:rotateX(0deg)}90%{opacity:0}100%{opacity:0}}
+  .pulse{animation:pulse 10s ease-in-out infinite}
+  @keyframes pulse{0%,55%{opacity:1}65%{opacity:.35}75%{opacity:1}85%{opacity:.35}92%,100%{opacity:0}}</style>
+<rect x="0.5" y="0.5" width="409" height="151" rx="10" fill="#0d1117" stroke="#30363d"/>
+<rect class="sq" style="animation-delay:-9.50s" x="20.0" y="18.0" width="10" height="10" rx="2.5" fill="#0e4429"/><rect class="sq" style="animation-delay:-9.43s" x="35.0" y="18.0" width="10" height="10" rx="2.5" fill="#006d32"/><rect class="sq" style="animation-delay:-9.36s" x="50.0" y="18.0" width="10" height="10" rx="2.5" fill="#26a641"/><rect class="sq" style="animation-delay:-9.29s" x="65.0" y="18.0" width="10" height="10" rx="2.5" fill="#39d353"/><rect class="sq" style="animation-delay:-9.22s" x="80.0" y="18.0" width="10" height="10" rx="2.5" fill="#0e4429"/><rect class="sq" style="animation-delay:-9.15s" x="95.0" y="18.0" width="10" height="10" rx="2.5" fill="#006d32"/><rect class="sq" style="animation-delay:-9.08s" x="110.0" y="18.0" width="10" height="10" rx="2.5" fill="#26a641"/><rect class="sq" style="animation-delay:-9.01s" x="125.0" y="18.0" width="10" height="10" rx="2.5" fill="#39d353"/><text class="fade link" style="animation-delay:-9.30s" x="20" y="56" font-size="18" font-weight="700">household-energy-forecast</text><text class="fade muted" style="animation-delay:-9.15s" x="20" y="80" font-size="13.5">Household Energy: Streamlit dashboard estimating</text><text class="fade muted" style="animation-delay:-9.03s" x="20" y="99" font-size="13.5">next-day household electricity use in kWh, with…</text><circle cx="26" cy="128" r="6" fill="#DA5B0B"/><text class="fade" style="animation-delay:-8.90s" x="38" y="133" font-size="13">Jupyter Notebook</text><text class="fade muted" style="animation-delay:-8.80s" x="168" y="133" font-size="13">★ 0</text><text class="fade accent" style="animation-delay:-8.70s" x="20" y="120" font-size="12.5">live: household-energy-forecast.streamlit.app</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="196" viewBox="0 0 830 196" role="img">
+<style>
+  text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#1f2328}
+  .mono{font-family:'SF Mono',Consolas,'Liberation Mono',monospace}
+  .muted{fill:#59636e} .accent{fill:#216e39} .link{fill:#0969da}
+  .sq{opacity:0;transform-box:fill-box;transform-origin:center;animation:sq 10s ease-in-out infinite}
+  @keyframes sq{0%{opacity:0;transform:scale(.3)}5%{opacity:1;transform:scale(1)}80%{opacity:1;transform:scale(1)}90%{opacity:0;transform:scale(.3)}100%{opacity:0}}
+  .fade{opacity:0;animation:fade 10s ease infinite}
+  @keyframes fade{0%{opacity:0;transform:translateY(6px)}6%{opacity:1;transform:translateY(0)}80%{opacity:1;transform:translateY(0)}90%{opacity:0}100%{opacity:0}}
+  .flick{animation:flick 10s linear infinite}
+  @keyframes flick{0%{opacity:.12}12%{opacity:.5}24%{opacity:.08}36%{opacity:.45}48%{opacity:.15}60%{opacity:.4}72%{opacity:.2}82%{opacity:.25}90%{opacity:0}100%{opacity:0}}
+  .drop{opacity:0;transform-box:fill-box;transform-origin:center;animation:drop 10s ease infinite}
+  @keyframes drop{0%{opacity:0;transform:translateY(-26px)}6%{opacity:1;transform:translateY(0)}80%{opacity:1;transform:translateY(0)}90%{opacity:0}100%{opacity:0}}
+  .flip{opacity:0;transform-box:fill-box;transform-origin:center;animation:flip 10s ease infinite}
+  @keyframes flip{0%{opacity:0;transform:rotateX(90deg)}7%{opacity:1;transform:rotateX(0deg)}80%{opacity:1;transform:rotateX(0deg)}90%{opacity:0}100%{opacity:0}}
+  .pulse{animation:pulse 10s ease-in-out infinite}
+  @keyframes pulse{0%,55%{opacity:1}65%{opacity:.35}75%{opacity:1}85%{opacity:.35}92%,100%{opacity:0}}</style>
+<rect x="0.5" y="0.5" width="829" height="195" rx="10" fill="#ffffff" stroke="#d0d7de"/>
+<text class="fade" style="animation-delay:-9.90s" x="28" y="38" font-size="19" font-weight="700">Tech Stack</text><g class="flip" style="animation-delay:-9.70s">
+      <rect x="24" y="56" width="186" height="54" rx="9" fill="#00599C"/>
+      <text x="38" y="82" font-size="16.5" font-weight="700" fill="#ffffff">C++</text><rect x="38" y="94" width="9" height="9" rx="2" fill="#ffffff" opacity="0.25"/><rect x="51" y="94" width="9" height="9" rx="2" fill="#ffffff" opacity="0.45"/><rect x="64" y="94" width="9" height="9" rx="2" fill="#ffffff" opacity="0.65"/><rect x="77" y="94" width="9" height="9" rx="2" fill="#ffffff" opacity="0.8500000000000001"/></g><g class="flip" style="animation-delay:-9.48s">
+      <rect x="222" y="56" width="186" height="54" rx="9" fill="#3776AB"/>
+      <text x="236" y="82" font-size="16.5" font-weight="700" fill="#ffffff">Python</text><rect x="236" y="94" width="9" height="9" rx="2" fill="#ffffff" opacity="0.25"/><rect x="249" y="94" width="9" height="9" rx="2" fill="#ffffff" opacity="0.45"/><rect x="262" y="94" width="9" height="9" rx="2" fill="#ffffff" opacity="0.65"/><rect x="275" y="94" width="9" height="9" rx="2" fill="#ffffff" opacity="0.8500000000000001"/></g><g class="flip" style="animation-delay:-9.26s">
+      <rect x="420" y="56" width="186" height="54" rx="9" fill="#3178C6"/>
+      <text x="434" y="82" font-size="16.5" font-weight="700" fill="#ffffff">TypeScript</text><rect x="434" y="94" width="9" height="9" rx="2" fill="#ffffff" opacity="0.25"/><rect x="447" y="94" width="9" height="9" rx="2" fill="#ffffff" opacity="0.45"/><rect x="460" y="94" width="9" height="9" rx="2" fill="#ffffff" opacity="0.65"/><rect x="473" y="94" width="9" height="9" rx="2" fill="#ffffff" opacity="0.8500000000000001"/></g><g class="flip" style="animation-delay:-9.04s">
+      <rect x="618" y="56" width="186" height="54" rx="9" fill="#149ECA"/>
+      <text x="632" y="82" font-size="16.5" font-weight="700" fill="#ffffff">React</text><rect x="632" y="94" width="9" height="9" rx="2" fill="#ffffff" opacity="0.25"/><rect x="645" y="94" width="9" height="9" rx="2" fill="#ffffff" opacity="0.45"/><rect x="658" y="94" width="9" height="9" rx="2" fill="#ffffff" opacity="0.65"/><rect x="671" y="94" width="9" height="9" rx="2" fill="#ffffff" opacity="0.8500000000000001"/></g><g class="flip" style="animation-delay:-8.82s">
+      <rect x="24" y="122" width="186" height="54" rx="9" fill="#009688"/>
+      <text x="38" y="148" font-size="16.5" font-weight="700" fill="#ffffff">FastAPI</text><rect x="38" y="160" width="9" height="9" rx="2" fill="#ffffff" opacity="0.25"/><rect x="51" y="160" width="9" height="9" rx="2" fill="#ffffff" opacity="0.45"/><rect x="64" y="160" width="9" height="9" rx="2" fill="#ffffff" opacity="0.65"/><rect x="77" y="160" width="9" height="9" rx="2" fill="#ffffff" opacity="0.8500000000000001"/></g><g class="flip" style="animation-delay:-8.60s">
+      <rect x="222" y="122" width="186" height="54" rx="9" fill="#F7931E"/>
+      <text x="236" y="148" font-size="16.5" font-weight="700" fill="#1f2328">scikit-learn</text><rect x="236" y="160" width="9" height="9" rx="2" fill="#1f2328" opacity="0.25"/><rect x="249" y="160" width="9" height="9" rx="2" fill="#1f2328" opacity="0.45"/><rect x="262" y="160" width="9" height="9" rx="2" fill="#1f2328" opacity="0.65"/><rect x="275" y="160" width="9" height="9" rx="2" fill="#1f2328" opacity="0.8500000000000001"/></g><g class="flip" style="animation-delay:-8.38s">
+      <rect x="420" y="122" width="186" height="54" rx="9" fill="#0F80CC"/>
+      <text x="434" y="148" font-size="16.5" font-weight="700" fill="#ffffff">SQLite</text><rect x="434" y="160" width="9" height="9" rx="2" fill="#ffffff" opacity="0.25"/><rect x="447" y="160" width="9" height="9" rx="2" fill="#ffffff" opacity="0.45"/><rect x="460" y="160" width="9" height="9" rx="2" fill="#ffffff" opacity="0.65"/><rect x="473" y="160" width="9" height="9" rx="2" fill="#ffffff" opacity="0.8500000000000001"/></g><g class="flip" style="animation-delay:-8.16s">
+      <rect x="618" y="122" width="186" height="54" rx="9" fill="#3ECF8E"/>
+      <text x="632" y="148" font-size="16.5" font-weight="700" fill="#1f2328">Supabase</text><rect x="632" y="160" width="9" height="9" rx="2" fill="#1f2328" opacity="0.25"/><rect x="645" y="160" width="9" height="9" rx="2" fill="#1f2328" opacity="0.45"/><rect x="658" y="160" width="9" height="9" rx="2" fill="#1f2328" opacity="0.65"/><rect x="671" y="160" width="9" height="9" rx="2" fill="#1f2328" opacity="0.8500000000000001"/></g>
+</svg>
